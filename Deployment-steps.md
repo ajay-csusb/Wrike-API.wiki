@@ -3,6 +3,7 @@ Deployment steps
 `cd ~/Wrike-API`.
 
 Always check which branch you are on. By default its dev when switching to production it should be set to master.
+
 Run `npm update`.
 
 Get all existing node processes by running `ps -ax | grep node`
