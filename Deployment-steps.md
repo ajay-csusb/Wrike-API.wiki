@@ -15,8 +15,11 @@ The output may contain such statements.
 ```
 
 Kill all existing node processes.
+```
 kill -9 26700
 kill -9 26706
+```
+
 - Run `nodemon app.js`
 
 Important commands used for debugging
